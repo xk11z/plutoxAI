@@ -1,8 +1,8 @@
-# 🚀 plutoxAI•臻 智能渗透测试系统 💀
+# 🚀 至臻版•plutoxAI智能渗透测试系统 💀
 
 ## 📌 系统简介
 
-plutoxai•臻 为 plutoxai 升级版，本系统基于 **Windows + WSL (Kali Linux)** 双环境搭建，是一套整合多类AI安全工具的一体化渗透测试平台。系统将大语言模型能力与传统渗透测试工具深度结合，覆盖Web安全、内网攻防、二进制逆向、API测试、流量分析等多个安全领域，可实现渗透测试全流程的智能化、自动化提效，免费分享。
+plutoxai•至臻 为 plutoxai 臻升级版，本系统基于 **Windows + WSL (Kali Linux)** 双环境搭建，是一套整合多类AI安全工具的一体化渗透测试平台。系统将大语言模型能力与传统渗透测试工具深度结合，覆盖Web安全、内网攻防、二进制逆向、API测试、流量分析等多个安全领域，可实现渗透测试全流程的智能化、自动化提效，免费分享。
 
 ## 🏗️ 环境架构
 
@@ -10,50 +10,47 @@ plutoxai•臻 为 plutoxai 升级版，本系统基于 **Windows + WSL (Kali Li
 - 🐧 **WSL Kali 子系统层**：运行Linux原生AI渗透框架、漏洞利用工具与命令行类安全工具，提供完整的Linux攻防生态
 - 🔗 双环境支持互通联动，可通过MCP协议实现AI模型跨环境统一调度各类安全工具
 
-🆕 本次更新亮点，占用内存不变  
-✅ 新增：云安全、代码审计、免杀Skill模块   
-✅ 新增：ARL资产灯塔重构版、beef‑xss、ZAP、Nessus、AWVS、AppScan、Starkiller、MobSF一键扫描
-✅ 新增：Yakit MCP、Burp Suite全套插件包   
-✅ 新增：DSH渗透测试插件、文件上传漏洞专项模块   
+🆕 本次更新亮点
+
+✅ 新增：全新启动工具登场
+
+✅ 新增：burp mcp，chrome mcp，绕检测版claude code
+
+✅ 新增：ARTEX，REA
+
+✅ 新增：js逆向包，等部分工具
+
 ✅ 迭代：旧版工具包整理维护，系统环境整体优化升级
 
 ## 📌 下载安装
 开机密码mwx123!@#,pentagi为默认账号密码，其他web登录账号密码为admin：pluto@2026
 ### 百度网盘扫码
-<img width="430" height="430" alt="微信图片_20260826095038_16_2" src="https://github.com/user-attachments/assets/4e290e4d-325b-4a2f-898f-d36e339dda97" />
 
-### 夸克网盘扫码
-<img width="430" height="450" alt="微信图片_20260826095037_15_2" src="https://github.com/user-attachments/assets/d300ab5f-1a5c-4621-a5ee-5d0983221b6d" />
+<img width="400" height="400" alt="image" src="https://github.com/user-attachments/assets/e873e4ce-03f0-47db-aace-e285d73ab89d" />
 
 
 - 截图展示部分工具
 - 主界面
 
-<img width="1366" height="768" alt="Snipaste_2026-08-25_15-24-51" src="https://github.com/user-attachments/assets/fed2cc25-0b8d-4a6f-a555-cfcf92781d5c" />
+<img width="1756" height="1829" alt="大屏" src="https://github.com/user-attachments/assets/2c916ca8-9037-4fd6-872f-3dec5c05da9b" />
+
+
+<img width="1645" height="929" alt="pluto" src="https://github.com/user-attachments/assets/f5d3df74-cede-4f43-88ce-376c7367ce62" />
 
 
 - webAI渗透工具
-<img width="497" height="348" alt="屏幕截图 2026-08-26 203159" src="https://github.com/user-attachments/assets/825fbd08-9770-44c5-b86c-3a1b075194e6" />
+<img width="684" height="244" alt="浏览器" src="https://github.com/user-attachments/assets/a73d3373-f904-4ab4-8b39-0fb7e8627131" />
+
 
 
 - 新增扫描器
-- <img width="1366" height="768" alt="Snipaste_2026-08-25_14-57-39" src="https://github.com/user-attachments/assets/3d73620a-2da4-4f0f-944a-08a16c18d5b5" />
 
-<img width="1228" height="459" alt="Snipaste_2026-08-24_13-14-41" src="https://github.com/user-attachments/assets/8131a90f-9381-4207-ac40-8538d10db1f7" />
-
-- MCP
-
-<img width="478" height="306" alt="屏幕截图 2026-08-26 203317" src="https://github.com/user-attachments/assets/4f15406b-339b-44ed-a841-5b4230095968" />
+<img width="802" height="379" alt="artex" src="https://github.com/user-attachments/assets/1d9860fb-bd01-43e2-9aef-461e6286a0da" />
 
 
-- web渗透工具
+- 魔改claude code
 
-<img width="1366" height="768" alt="Snipaste_2026-08-25_15-38-47" src="https://github.com/user-attachments/assets/61eccadf-1171-47a1-baf0-7e077e761171" />
-
-
-- 内网渗透工具
-
-<img width="506" height="352" alt="屏幕截图 2026-08-26 203214" src="https://github.com/user-attachments/assets/e6b962dc-fcb1-4060-90d8-6bfdf3d75b8d" />
+<img width="1095" height="443" alt="魔改claude" src="https://github.com/user-attachments/assets/7d32e7f6-fb2b-4559-ab41-52a5152ee37b" />
 
 
 
@@ -110,7 +107,8 @@ plutoxai•臻 为 plutoxai 升级版，本系统基于 **Windows + WSL (Kali Li
 ## ✨交流群
 
 
-<img width="1215" height="1742" alt="微信图片_20260826202802_19_2" src="https://github.com/user-attachments/assets/69f4c627-527d-4d2a-ba60-79d96f22b3a9" />
+<img width="349" height="500" alt="微信图片_20261121110127_37_2" src="https://github.com/user-attachments/assets/830e777e-ff2f-47bb-9033-7d91c9804781" />
+
 
 
 ## ✨参考项目
